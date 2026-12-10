@@ -4,6 +4,7 @@ Microphone noise suppression (RNNoise) with an input sensitivity threshold, micr
 
 Requires a virtual audio cable (e.g. VB-CABLE). The app's output is the cable's input; applications use the cable's output as the microphone.
 
+(For now, the interface is only available in Russian)
 ## Run
 
 ```
