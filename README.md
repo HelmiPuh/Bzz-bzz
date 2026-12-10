@@ -15,3 +15,6 @@ python bzz.py
 ## Build exe
 
 `build.bat` → `dist\BzzBzz.exe`
+
+## LOL
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/0d822e88-9f07-4908-aea5-357050792ca3" />
