@@ -20,4 +20,5 @@ python bzz.py
 <img width="609" height="736" alt="image" src="https://github.com/user-attachments/assets/28f77f3f-47fb-4677-89d3-117846a85aea" />
 
 <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/0d822e88-9f07-4908-aea5-357050792ca3" />
+
 Pupue
