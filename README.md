@@ -1,16 +1,16 @@
 # Bzz bzz
 
-Шумоподавление микрофона (RNNoise) с порогом чувствительности, проверкой микрофона и работой в трее. Windows 10/11.
+Microphone noise suppression (RNNoise) with an input sensitivity threshold, microphone test and system tray mode. Windows 10/11.
 
-Требуется виртуальный аудиокабель (например, VB-CABLE). Выход программы — вход кабеля, в приложениях микрофоном выбирается выход кабеля.
+Requires a virtual audio cable (e.g. VB-CABLE). The app's output is the cable's input; applications use the cable's output as the microphone.
 
-## Запуск
+## Run
 
 ```
 python -m pip install -r requirements.txt
 python bzz.py
 ```
 
-## Сборка exe
+## Build exe
 
 `build.bat` → `dist\BzzBzz.exe`
